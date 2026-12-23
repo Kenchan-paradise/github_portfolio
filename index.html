@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Portfolio of Kenta: AI agents, data analysis and machine learning projects in Python." />
+        <meta name="author" content="Kenta" />
+        <title>Kenta | Portfolio</title>
+        <link rel="icon" type="image/svg+xml" href="assets/img/monogram.svg" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Portfolio additions-->
+        <link href="css/portfolio.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+            <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                <span class="d-block d-lg-none">Kenta</span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/monogram.svg" alt="Kenta" /></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- Page Content-->
+        <div class="container-fluid p-0">
+            <!-- About-->
+            <section class="resume-section" id="about">
+                <div class="resume-section-content">
+                    <h1 class="mb-2">
+                        Kenta
+                        <span class="todo">Surname</span>
+                    </h1>
+                    <div class="subheading mb-5">
+                        Helsinki, Finland ·
+                        <span class="todo">Email address</span>
+                    </div>
+                    <p class="lead mb-5"><span class="todo">Two or three sentences about you: what you do now and what work you are looking for.</span></p>
+                    <div class="social-icons">
+                        <a class="social-icon" href="https://github.com/Kenchan-paradise" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+                    </div>
+                    <!-- todo: add LinkedIn inside .social-icons once the address is known:
+                    <a class="social-icon" href="https://www.linkedin.com/in/..." aria-label="LinkedIn profile"><i class="fab fa-linkedin-in"></i></a>
+                    -->
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Projects-->
+            <section class="resume-section" id="projects">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Projects</h2>
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col">
+                            <article class="card project-card h-100">
+                                <div class="project-figure">
+                                    <ol class="project-steps">
+                                        <li>Customer asks a question</li>
+                                        <li>Search the shop's documents for the closest passages</li>
+                                        <li>Look up the order if one is mentioned</li>
+                                        <li>Claude answers from what was found</li>
+                                        <li>Save a summary when the chat ends</li>
+                                    </ol>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h3>Customer success agent</h3>
+                                    <p>A command-line support agent for a fictional coffee subscription shop, built in stages from a single API call to retrieval-augmented generation (RAG). After the second turn it condenses the conversation into a summary, so long chats do not keep growing the prompt.</p>
+                                    <p class="project-tools text-muted">Python, Anthropic API, ChromaDB, sentence-transformers</p>
+                                    <a class="mt-auto" href="https://github.com/Kenchan-paradise/customer_success_agent">View customer_success_agent on GitHub</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col">
+                            <article class="card project-card h-100">
+                                <div class="project-figure">
+                                    <ol class="project-steps">
+                                        <li>Start every morning at 08:00</li>
+                                        <li>Search the web for openings with Claude</li>
+                                        <li>Score each one from 1 to 10 against a profile</li>
+                                        <li>Drop duplicates and passed deadlines</li>
+                                        <li>Add the rest to a Google Sheet</li>
+                                    </ol>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h3>Job search agent</h3>
+                                    <p>A scheduled assistant that finds job listings and keeps those scoring 6 or higher. Deadlines arrive as free text such as "Rolling" or "Apply by July 15", so the filter parses them loosely and keeps a listing when the date is unclear.</p>
+                                    <p class="project-tools text-muted">Python, Anthropic API with web search, Google Sheets, macOS launchd</p>
+                                    <a class="mt-auto" href="https://github.com/Kenchan-paradise/job_agent">View job_agent on GitHub</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col">
+                            <article class="card project-card h-100">
+                                <div class="project-figure">
+                                    <img src="assets/img/projects/messy-data-eda.png" width="1350" height="1050" loading="lazy" alt="Scatter plot of 2,650 teachers on two principal components, coloured by three k-means clusters that touch and overlap" />
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h3>Finnish teachers' digital skills</h3>
+                                    <p>Cleaning and exploring a University of Turku dataset of 4,988 rows. Blanks stored as spaces hid that about 46% of self-efficacy answers were missing. K-means and PCA on the 2,650 complete cases gave three groups with a silhouette score of 0.29, which points to a continuum more than distinct teacher types.</p>
+                                    <p class="project-tools text-muted">Python, pandas, scikit-learn, seaborn, Jupyter</p>
+                                    <a class="mt-auto" href="https://github.com/Kenchan-paradise/messy-data-eda">View messy-data-eda on GitHub</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col">
+                            <article class="card project-card h-100">
+                                <div class="project-figure">
+                                    <img src="assets/img/projects/ml-foundations-comparison.png" width="640" height="480" loading="lazy" alt="Confusion matrix for k-nearest neighbours: 97 true negatives, 13 false positives, 18 false negatives, 51 true positives" />
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h3>Comparing classifiers on Titanic data</h3>
+                                    <p>Five classic models trained on the same split and compared on accuracy, precision, recall and F1. K-nearest neighbours had the best recall (0.74) and F1 (0.77), while the support vector machine had the best precision (0.83). The write-up explains when each one is the better choice.</p>
+                                    <p class="project-tools text-muted">Python, pandas, scikit-learn, matplotlib, Jupyter</p>
+                                    <a class="mt-auto" href="https://github.com/Kenchan-paradise/ml-foundations-comparison">View ml-foundations-comparison on GitHub</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Experience-->
+            <section class="resume-section" id="experience">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Experience</h2>
+                    <!-- todo: copy this block once per role-->
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-2"><span class="todo">Job title</span></h3>
+                            <div class="subheading mb-3"><span class="todo">Organisation</span></div>
+                            <p><span class="todo">What you did and what came of it.</span></p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="todo">Start and end dates</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Education-->
+            <section class="resume-section" id="education">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Education</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">University of Helsinki</h3>
+                            <div class="subheading mb-3">Master's degree in Education</div>
+                            <p><span class="todo">Thesis topic or specialisation</span></p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="todo">Years</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Skills-->
+            <section class="resume-section" id="skills">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Skills</h2>
+                    <div class="subheading mb-2">Data analysis and machine learning</div>
+                    <p class="mb-4">Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter</p>
+                    <div class="subheading mb-2">AI agents</div>
+                    <p class="mb-4">Anthropic API, tool use, retrieval-augmented generation, ChromaDB</p>
+                    <div class="subheading mb-2">Currently learning</div>
+                    <p class="mb-4">React</p>
+                    <div class="subheading mb-2">Languages</div>
+                    <p class="mb-0">Japanese (native), English (fluent), Finnish (A2)</p>
+                </div>
+            </section>
+            <footer class="site-footer text-muted">
+                Built on the <a href="https://startbootstrap.com/theme/resume">Resume theme</a> by Start Bootstrap, used under the MIT License.
+            </footer>
+        </div>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
